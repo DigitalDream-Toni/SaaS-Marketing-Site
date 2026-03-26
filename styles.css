@@ -383,6 +383,23 @@ a {
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
+.media-panel {
+  display: grid;
+  gap: 20px;
+}
+
+.media-panel img,
+.section-media img {
+  width: 100%;
+  border-radius: 22px;
+  display: block;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.section-media {
+  margin: 24px 0 32px;
+}
+
 .panel-line {
   display: flex;
   align-items: center;
